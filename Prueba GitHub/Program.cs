@@ -9,7 +9,7 @@ switch (opcion)
         string comida = Console.ReadLine();
         if (comida == "burger")
             Console.WriteLine("Puede comer");
-        else if (comida == "Pizza")
+        else if (comida == "pizza")
             Console.WriteLine("Podria ir a comer");
         else
             Console.WriteLine("No puede comer nada");
@@ -18,7 +18,7 @@ switch (opcion)
     case 2:
         Console.Write("Que quiere tomar?: ");
         string agua = Console.ReadLine();
-        if (agua == "Agua")
+        if (agua == "agua")
             Console.WriteLine("Puede tomar");
         else if (agua == "coca")
             Console.WriteLine("Eso no es sano");
